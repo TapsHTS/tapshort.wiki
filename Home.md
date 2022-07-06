@@ -1,1 +1,1 @@
-# Bienvenue dans le wiki d'utilisation de `Tapshort`
+# Welcome to the `Tapshort` wiki
